@@ -13,6 +13,7 @@ import { mountClassSetup } from './classroom.js';
 import { mountProf } from './prof.js';
 import { BONUS } from './bonus/index.js';
 import { HUB, hubSend, hubDoneHtml, hubCatalogue } from './hub.js';
+import { PONT } from './pont-prof.js'; // pont avec « Dans ma classe ! » : inactif hors de ce site
 import { buildConceptSet, buildConcept, conceptTotal } from './content/qcm.js';
 
 const app = document.getElementById('app');

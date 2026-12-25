@@ -130,3 +130,9 @@ Méthode en 4 étapes partout · le terme est toujours « radical », jamais « 
 1. `npm run chiffrer` avec votre vrai mot de passe (10 caractères ou plus).
 2. `git status` : `public/prof/` présent, `prive/` absent.
 3. Envoyer sur GitHub (`juliecarnis-web/vocabulaire-cm2`), puis Vercel : Output Directory = `public`, pas de build.
+
+## Pont avec « Dans ma classe ! »
+Trois changements seulement : `public/js/pont-prof.js` (commun à toutes les applis), `public/js/pont-appli.js` (propre à cette appli) et une ligne d'import dans `public/js/app.js`.
+Le pont est inactif quand l'appli est ouverte normalement. Il n'obéit qu'à l'adresse écrite dans `ORIGINES` (`pont-prof.js`), et ne donne les exercices qu'avec le mot de passe de l'espace enseignant, qui n'est enregistré nulle part.
+La fiche (PDF, modelage) et la projection d'un exercice sont celles de l'appli : le pont utilise ses boutons « Préparer le PDF » et « Projeter au TNI » (`#pprint`, `#pplay`) et la classe `.xex`. Garder ces noms si `prof.js` change.
+Tests : `node tests/pont.mjs`.
