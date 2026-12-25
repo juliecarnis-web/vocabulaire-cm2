@@ -313,8 +313,9 @@ const regen = (ex) => (ex.concept ? buildConcept(ex.notion, Number(ex.key.split(
 // ───────────────────────────── Routeur ─────────────────────────────
 // Depuis l'accueil « Je révise, je mémorise » (voir hub.js) : liste des chapitres, démarrage direct, fin signalée.
 function hubRoute(path) {
-  if (path === 'catalogue') { hubCatalogue(NOTIONS.filter((n) => n.ready)); return true; }
-  if (path === '' || path === 'accueil') { mount(null); setView(hubDoneHtml(), { title: 'Terminé' }); hubSend('fini'); return true; }
+  if (path === 'catalogue') { hubCatalogue(NOTIONS.filter((n) => n.ready), BONUS); return true; }
+  // « ← Bonus » (#bonus) en haut d'un bonus ramène aussi à l'accueil « Je révise, je mémorise ».
+  if (path === '' || path === 'accueil' || path === 'bonus') { mount(null); setView(hubDoneHtml(), { title: 'Terminé' }); hubSend('fini'); return true; }
   const p = params(), ids = orderedIds(idsFromParams(p)), q = Number(p.get('q')) || 8;
   if (!p.has('auto') || !ids.length) return false;
   if (path === 'apprendre') startLearn(ids);
