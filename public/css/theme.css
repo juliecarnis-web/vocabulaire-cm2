@@ -1,0 +1,10 @@
+/* THÈME DE LA MATIÈRE — le seul fichier de style qui change d'une application à l'autre
+   (avec assets/logo.png, assets/favicon.png et le nom dans index.html). Vocabulaire : rose des fiches. */
+:root {
+  --subject: #d6005c;       /* couleur de la matière (blanc dessus : contraste 5,2) */
+  --subject-soft: #fde7f0;  /* fond clair de la même couleur */
+  --subject-ink: #a10045;   /* version foncée (textes colorés sur fond clair) */
+  --accent-2: #1f3f7d;      /* 2e couleur : le bleu marine des fiches */
+}
+.logo { background-image: url('../assets/logo.png'); }
+.hero .logo { aspect-ratio: 493 / 601; }

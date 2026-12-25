@@ -1,0 +1,802 @@
+{
+"l'odorat": [
+"L'odorat.",
+0.95
+],
+"le teint": [
+"Le tin.",
+0.88
+],
+"une auscultation": [
+"Une auscultation.",
+0.88
+],
+"l'ouïe": [
+"L'ouie.",
+0.88
+],
+"une vertèbre": [
+"Une vertèbre.",
+0.8
+],
+"frissonner": [
+"Frissonné.",
+0.8
+],
+"palper": [
+"Palpé.",
+0.88
+],
+"se sustenter": [
+"Se sustenté.",
+0.88
+],
+"immobile": [
+"Immobile !",
+0.88
+],
+"pâle": [
+"Pâle.",
+0.8
+],
+"le chagrin": [
+"Le chagrin.",
+0.88
+],
+"le remords": [
+"Le remords.",
+0.8
+],
+"l'allégresse": [
+"L'allégresse !",
+0.88
+],
+"l'inquiétude": [
+"L'inquiétude !",
+0.88
+],
+"la sérénité": [
+"La sérénité.",
+0.8
+],
+"attrister": [
+"Attristé.",
+0.8
+],
+"effrayer": [
+"Effrayé.",
+0.8
+],
+"se réjouir": [
+"Se réjouir !",
+0.8
+],
+"joyeux": [
+"Joyeux.",
+0.95
+],
+"serein": [
+"Serein.",
+0.88
+],
+"le courage": [
+"Le courage !",
+0.88
+],
+"la beauté": [
+"La beauté.",
+0.95
+],
+"la laideur": [
+"La laideur !",
+0.8
+],
+"renforcer": [
+"Renforcé.",
+0.8
+],
+"arrogant": [
+"Arrogant !",
+0.95
+],
+"cruel": [
+"Cruel !",
+0.95
+],
+"généreux": [
+"Généreux !",
+0.8
+],
+"robuste": [
+"Robuste.",
+0.88
+],
+"téméraire": [
+"Téméraire.",
+0.95
+],
+"attentivement": [
+"Attentivement.",
+0.88
+],
+"un hébergement": [
+"Un hébergement.",
+0.8
+],
+"le savoir-vivre": [
+"Le savoir-vivre.",
+0.95
+],
+"l'entraide": [
+"L'entraide !",
+0.8
+],
+"la parenté": [
+"La parenté.",
+0.8
+],
+"accueillir": [
+"Accueillir.",
+0.8
+],
+"héberger": [
+"Hébergé.",
+0.95
+],
+"reloger": [
+"Relogé !",
+0.8
+],
+"amical": [
+"Amical.",
+0.8
+],
+"bienveillant": [
+"Bienveillant.",
+0.8
+],
+"parental": [
+"Parental !",
+0.8
+],
+"un argument": [
+"Un argument !",
+0.8
+],
+"un porte-voix": [
+"Un, porteu voix.",
+0.88
+],
+"une opinion": [
+"Une opinion.",
+0.95
+],
+"argumenter": [
+"Argumenté !",
+0.88
+],
+"clamer": [
+"Clamé.",
+0.8
+],
+"contredire": [
+"Contredire.",
+0.95
+],
+"murmurer": [
+"Murmuré !",
+0.88
+],
+"susurrer": [
+"Suçuré.",
+0.88
+],
+"bruyant": [
+"Bruyant !",
+0.8
+],
+"moqueur": [
+"Moqueur.",
+0.88
+],
+"un raisonnement": [
+"Un raisonnement.",
+0.8
+],
+"une conclusion": [
+"Une conclusion !",
+0.8
+],
+"une énigme": [
+"Une énigme.",
+0.95
+],
+"la lucidité": [
+"La lucidité.",
+0.88
+],
+"analyser": [
+"Analysé.",
+0.8
+],
+"conclure": [
+"Conclure.",
+0.88
+],
+"mémoriser": [
+"Mémorisé.",
+0.88
+],
+"raisonner": [
+"Raisonné !",
+0.88
+],
+"lisible": [
+"Lisible.",
+0.88
+],
+"pertinent": [
+"Pertinent.",
+0.8
+],
+"un entraînement": [
+"Un entraînement.",
+0.88
+],
+"une ascension": [
+"Une ascension !",
+0.95
+],
+"l'endurance": [
+"L'endurance !",
+0.95
+],
+"la ténacité": [
+"La ténacité.",
+0.88
+],
+"bondir": [
+"Bondir !",
+0.88
+],
+"fortifier": [
+"Fortifié.",
+0.88
+],
+"se hisser": [
+"Se hissé.",
+0.8
+],
+"endurant": [
+"Endurant !",
+0.88
+],
+"invincible": [
+"Invincible !",
+0.88
+],
+"résolu": [
+"Résolu.",
+0.8
+],
+"un couvre-feu": [
+"Un couvre-feu !",
+0.95
+],
+"un monarque": [
+"Un monarque !",
+0.88
+],
+"un souverain": [
+"Un souverain.",
+0.88
+],
+"une geôle": [
+"Une geôle.",
+0.8
+],
+"l'innocence": [
+"Linossance.",
+0.88
+],
+"bannir": [
+"Bannir !",
+0.88
+],
+"emprisonner": [
+"Emprisonné.",
+0.8
+],
+"punir": [
+"Punir.",
+0.88
+],
+"équitable": [
+"Équitable !",
+0.95
+],
+"impartial": [
+"Impartial !",
+0.95
+],
+"le crépuscule": [
+"Le crépuscule.",
+0.88
+],
+"un mûrier": [
+"Un mûrier !",
+0.88
+],
+"un torrent": [
+"Un torrent.",
+0.8
+],
+"la floraison": [
+"La floraison !",
+0.95
+],
+"une oasis": [
+"Une oasisse.",
+0.88
+],
+"déborder": [
+"Débordé.",
+0.88
+],
+"germer": [
+"Germé.",
+0.8
+],
+"tarir": [
+"Tarir !",
+0.88
+],
+"aride": [
+"Aride.",
+0.88
+],
+"féroce": [
+"Féroce.",
+0.95
+],
+"un astre": [
+"Un astre.",
+0.95
+],
+"un mythe": [
+"Un mitte.",
+0.8
+],
+"un télescope": [
+"Un télescope !",
+0.88
+],
+"l'imagination": [
+"L'imagination.",
+0.95
+],
+"une longue-vue": [
+"Une longue-vue.",
+0.95
+],
+"découvrir": [
+"Découvrir !",
+0.95
+],
+"métamorphoser": [
+"Métamorphosé.",
+0.95
+],
+"se hâter": [
+"Se hâté.",
+0.8
+],
+"invisible": [
+"Invisible !",
+0.88
+],
+"merveilleux": [
+"Merveilleux.",
+0.95
+],
+"un poumon": [
+"Un poumon.",
+0.95
+],
+"un engourdissement": [
+"Un engourdissement !",
+0.8
+],
+"la colonne vertébrale": [
+"La colonne vertébrale !",
+0.88
+],
+"la rugosité": [
+"La rugosité !",
+0.88
+],
+"ausculter": [
+"Ausculté.",
+0.88
+],
+"manipuler": [
+"Manipulé.",
+0.8
+],
+"se réhydrater": [
+"Se réhydraté !",
+0.8
+],
+"douloureux": [
+"Douloureux.",
+0.8
+],
+"oculaire": [
+"Oculaire.",
+0.8
+],
+"délicatement": [
+"Délicatement !",
+0.8
+],
+"l'effroi": [
+"L'effroi.",
+0.95
+],
+"le sang-froid": [
+"Le sang-froid.",
+0.8
+],
+"l'angoisse": [
+"L'angoisse.",
+0.95
+],
+"la mélancolie": [
+"La mélancolie.",
+0.95
+],
+"la tristesse": [
+"La tristesse !",
+0.8
+],
+"désespérer": [
+"Désespéré.",
+0.8
+],
+"jalouser": [
+"Jalousé.",
+0.95
+],
+"incrédule": [
+"Incrédule !",
+0.88
+],
+"mécontent": [
+"Mécontent !",
+0.88
+],
+"tendrement": [
+"Tendrement !",
+0.95
+],
+"le franc-parler": [
+"Le fran-parlé.",
+0.88
+],
+"la générosité": [
+"La générosité !",
+0.95
+],
+"embellir": [
+"Embellir !",
+0.95
+],
+"rougir": [
+"Rougir !",
+0.95
+],
+"avare": [
+"Avare !",
+0.95
+],
+"disgracieux": [
+"Disgracieux.",
+0.88
+],
+"loyal": [
+"Loi-yal.",
+0.8
+],
+"sévère": [
+"Sévère.",
+0.95
+],
+"vigoureux": [
+"Vigoureux !",
+0.88
+],
+"courageusement": [
+"Courageusement !",
+0.88
+],
+"un hôte": [
+"Un nôte.",
+0.95
+],
+"l'amitié": [
+"L'amitié !",
+0.95
+],
+"la fraternité": [
+"La fraternité.",
+0.8
+],
+"la solidarité": [
+"La solidarité.",
+0.88
+],
+"fraterniser": [
+"Fraternisé !",
+0.8
+],
+"rejeter": [
+"Rejeté.",
+0.8
+],
+"se réconcilier": [
+"Se réconcilié.",
+0.8
+],
+"apparenté": [
+"Apparenté.",
+0.95
+],
+"fraternel": [
+"Fraternel !",
+0.88
+],
+"chaleureusement": [
+"Chaleureusement !",
+0.95
+],
+"un murmure": [
+"Un murmure !",
+0.88
+],
+"une explication": [
+"Une explication.",
+0.95
+],
+"une rengaine": [
+"Une rengaine.",
+0.88
+],
+"chuchoter": [
+"Chuchoté.",
+0.88
+],
+"confirmer": [
+"Confirmé.",
+0.8
+],
+"démentir": [
+"Démentir.",
+0.88
+],
+"proclamer": [
+"Proclamé.",
+0.95
+],
+"vociférer": [
+"Vociféré !",
+0.88
+],
+"criard": [
+"Criard !",
+0.88
+],
+"discrètement": [
+"Discrètement.",
+0.95
+],
+"la compréhension": [
+"La compréhension.",
+0.8
+],
+"une déduction": [
+"Une déduction !",
+0.88
+],
+"une hypothèse": [
+"Une hypothèse.",
+0.88
+],
+"la réflexion": [
+"La réflexion.",
+0.95
+],
+"comprendre": [
+"Comprendre.",
+0.88
+],
+"déduire": [
+"Déduire !",
+0.95
+],
+"prévoir": [
+"Prévoir !",
+0.88
+],
+"réfléchir": [
+"Réfléchir !",
+0.8
+],
+"logique": [
+"Logique !",
+0.8
+],
+"logiquement": [
+"Logiquement.",
+0.88
+],
+"l'épuisement": [
+"L'épuisement !",
+0.8
+],
+"la détermination": [
+"La détermination.",
+0.8
+],
+"la persévérance": [
+"La persévérance.",
+0.8
+],
+"une victoire": [
+"Une victoire !",
+0.88
+],
+"escalader": [
+"Escaladé.",
+0.8
+],
+"gravir": [
+"Gravir.",
+0.8
+],
+"vaincre": [
+"Vaincre.",
+0.8
+],
+"exténué": [
+"Exténué !",
+0.88
+],
+"persévérant": [
+"Persévérant !",
+0.95
+],
+"résolument": [
+"Résolument !",
+0.8
+],
+"un jugement": [
+"Un jugement.",
+0.95
+],
+"un privilège": [
+"Un privilège.",
+0.95
+],
+"un tyran": [
+"Un tyran.",
+0.88
+],
+"l'impartialité": [
+"L'impartialité.",
+0.8
+],
+"la législation": [
+"La législation !",
+0.88
+],
+"désobéir": [
+"Désobéir !",
+0.95
+],
+"juger": [
+"Jugé.",
+0.88
+],
+"relâcher": [
+"Relâché.",
+0.8
+],
+"illégal": [
+"Illégal !",
+0.8
+],
+"injuste": [
+"Hein-juste.",
+0.88
+],
+"un marécage": [
+"Un marécage.",
+0.95
+],
+"un prédateur": [
+"Un prédateur.",
+0.88
+],
+"une éclosion": [
+"Une éclosion !",
+0.88
+],
+"la germination": [
+"La germination.",
+0.8
+],
+"la sécheresse": [
+"La sécheresse !",
+0.95
+],
+"dévorer": [
+"Dévoré !",
+0.95
+],
+"reboiser": [
+"Reboisé !",
+0.8
+],
+"aquatique": [
+"Aquatique !",
+0.95
+],
+"boueux": [
+"Bou-eux.",
+0.8
+],
+"humide": [
+"Humide.",
+0.88
+],
+"un dragon": [
+"Un dragon !",
+0.88
+],
+"un sortilège": [
+"Un sortilège.",
+0.95
+],
+"une fable": [
+"Une fable !",
+0.95
+],
+"une légende": [
+"Une légende.",
+0.95
+],
+"une métamorphose": [
+"Une métamorphose.",
+0.8
+],
+"imaginer": [
+"Imaginé !",
+0.88
+],
+"observer": [
+"Observé !",
+0.88
+],
+"céleste": [
+"Céleste !",
+0.8
+],
+"légendaire": [
+"Légendaire !",
+0.88
+],
+"mystérieux": [
+"Mystérieux.",
+0.8
+]
+}

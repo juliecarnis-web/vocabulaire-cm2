@@ -1,0 +1,16 @@
+{
+  "name": "vocabulaire-cm2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application web d'entraînement en vocabulaire pour le CM2 (leçons, méthodes, QCM, exercices sur 3 niveaux, mode TNI).",
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "start": "npx --yes serve public",
+    "test:navigateur": "python3 tests/e2e.py && python3 tests/e2e_bonus.py",
+    "chiffrer": "node tools/chiffrer.mjs",
+    "verifier": "node tools/verifier.mjs",
+    "a-valider": "node tools/a_valider.mjs",
+    "apercu": "node tools/bundle.mjs"
+  },
+  "license": "UNLICENSED"
+}
